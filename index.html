@@ -3,9 +3,24 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Gacén & Serra Dental</title>
+<title>Clínica Dental en Cambrils | Gacén &amp; Serra Dental</title>
+<meta name="description" content="GS Clínica Dental Gacén &amp; Serra en Cambrils: odontología general, ortodoncia, implantes, estética dental y odontopediatría. Pide tu cita en el 610 830 742.">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://gacenserradental.es/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_ES">
+<meta property="og:site_name" content="Gacén &amp; Serra Dental">
+<meta property="og:title" content="Clínica Dental en Cambrils | Gacén &amp; Serra Dental">
+<meta property="og:description" content="Odontología integral y estética en Rambla Jaume I, 9, Cambrils. Pide tu cita en el 610 830 742.">
+<meta property="og:url" content="https://gacenserradental.es/">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%23111110'/%3E%3Ctext x='32' y='40' font-family='Georgia' font-size='24' fill='%23b89a4a' text-anchor='middle'%3EGS%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Dentist","name":"GS Clínica Dental Gacén & Serra","url":"https://gacenserradental.es/","telephone":"+34610830742","email":"gacenserra@gmail.com","address":{"@type":"PostalAddress","streetAddress":"Rambla Jaume I, 9","addressLocality":"Cambrils","addressRegion":"Tarragona","addressCountry":"ES"},"sameAs":["https://www.instagram.com/gsclinicadental/"]}
+</script>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
-<script src="https://www.google.com/recaptcha/api.js?render=6LfH_nMtAAAAAF62WJnFNwFIgJhDXkE-t-UTzCHp"></script>
 <style>
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
 :root{
@@ -558,9 +573,32 @@ footer{
   .about-features{grid-template-columns:1fr}
   .strip-inner{flex-direction:column;align-items:flex-start;gap:14px}
 }
+
+/* Mejoras: accesibilidad y móvil */
+.skip-link{position:absolute;left:-9999px;top:0;background:var(--charcoal);color:var(--white);padding:10px 18px;z-index:200}
+.skip-link:focus{left:12px;top:12px}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+.mobile-cta{display:none}
+@media (max-width:768px){
+  .mobile-cta{display:grid;grid-template-columns:1fr 1fr;position:fixed;left:0;right:0;bottom:0;z-index:120;box-shadow:0 -4px 24px rgba(0,0,0,.18)}
+  .mobile-cta a{text-align:center;padding:16px 8px;font-size:12px;letter-spacing:2px;text-transform:uppercase;text-decoration:none;font-weight:500}
+  .mobile-cta .call{background:var(--charcoal);color:var(--white)}
+  .mobile-cta .wa{background:var(--gold);color:var(--white)}
+  body{padding-bottom:52px}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important}
+}
+
+.reviews-filters{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:22px}
+.reviews-filter{background:transparent;border:1px solid var(--gold);color:var(--charcoal);padding:9px 20px;border-radius:999px;font-family:inherit;font-size:11px;letter-spacing:2px;text-transform:uppercase;cursor:pointer;transition:.3s}
+.reviews-filter.active,.reviews-filter:hover{background:var(--gold);color:var(--white)}
+.reviews-footer{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
 </style>
 </head>
 <body>
+<a class="skip-link" href="#contacto">Saltar a pedir cita</a>
 
 <!-- NAV -->
 <nav id="mainNav">
@@ -756,163 +794,98 @@ footer{
       <div class="section-label">Opiniones</div>
       <h2 class="section-title">Lo que dicen <em>nuestros pacientes</em></h2>
       <p>Experiencias reales de pacientes que han confiado su sonrisa a nuestro equipo.</p>
-      <div class="reviews-summary"><span class="stars">★★★★★</span><span>Reseñas de pacientes en Google</span></div>
+      <div class="reviews-summary"><span class="stars">★★★★★</span><span><strong>5,0</strong> en Google · 28 reseñas &nbsp;|&nbsp; <strong>5 de 5</strong> en Doctoralia · 46 opiniones</span></div>
+      <div class="reviews-filters" role="group" aria-label="Filtrar reseñas por plataforma">
+        <button type="button" class="reviews-filter active" data-filter="all">Todas (74)</button>
+        <button type="button" class="reviews-filter" data-filter="google">Google (28)</button>
+        <button type="button" class="reviews-filter" data-filter="doctoralia">Doctoralia (46)</button>
+      </div>
     </div>
     <div class="reviews-carousel reveal" id="reviewsCarousel" aria-label="Reseñas de pacientes">
       <button class="carousel-arrow carousel-prev" type="button" aria-label="Reseñas anteriores">‹</button>
       <div class="reviews-viewport">
         <div class="reviews-track">
-        <div class="review-slide">
-          <article class="test-card">
-            <span class="google-badge"><span class="google-g">G</span> Google</span>
-            <span class="quote-mark">&quot;</span>
-            <span class="stars" aria-label="5 estrellas">★★★★★</span>
-            <blockquote class="review-text">Desde el primer momento me trataron con una amabilidad increíble. El resultado de mi ortodoncia superó todas mis expectativas. ¡100% recomendable!</blockquote>
-            <button class="review-more" type="button" aria-expanded="false">Leer reseña completa</button>
-            <div class="test-author">
-              <div class="author-av">ML</div>
-              <div class="author-info"><strong>María L.</strong><span>Paciente · Ortodoncia</span></div>
-            </div>
-          </article>
-        </div>
-        <div class="review-slide">
-          <article class="test-card">
-            <span class="google-badge"><span class="google-g">G</span> Google</span>
-            <span class="quote-mark">&quot;</span>
-            <span class="stars" aria-label="5 estrellas">★★★★★</span>
-            <blockquote class="review-text">Tenía mucho miedo al dentista y aquí me hicieron sentir completamente tranquilo. El implante fue perfecto y sin dolor. Me han cambiado la vida.</blockquote>
-            <button class="review-more" type="button" aria-expanded="false">Leer reseña completa</button>
-            <div class="test-author">
-              <div class="author-av">JP</div>
-              <div class="author-info"><strong>Jordi P.</strong><span>Paciente · Implantes</span></div>
-            </div>
-          </article>
-        </div>
-        <div class="review-slide">
-          <article class="test-card">
-            <span class="google-badge"><span class="google-g">G</span> Google</span>
-            <span class="quote-mark">&quot;</span>
-            <span class="stars" aria-label="5 estrellas">★★★★★</span>
-            <blockquote class="review-text">Llevo a mis hijos desde pequeños y siempre hemos recibido una atención excelente. Un equipo profesional y cercano de verdad. No cambiaría de clínica.</blockquote>
-            <button class="review-more" type="button" aria-expanded="false">Leer reseña completa</button>
-            <div class="test-author">
-              <div class="author-av">CR</div>
-              <div class="author-info"><strong>Carmen R.</strong><span>Paciente · Odontopediatría</span></div>
-            </div>
-          </article>
-        </div>
-        <div class="review-slide">
-          <article class="test-card">
-            <span class="google-badge"><span class="google-g">G</span> Google</span>
-            <span class="quote-mark">&quot;</span>
-            <span class="stars" aria-label="5 estrellas">★★★★★</span>
-            <blockquote class="review-text">1ª visita con la Dra. Carolina Gacén. Trato super agradable y profesional. Supo dar solución a mis problemas bucales de forma rápida y eficiente. Relación calidad-precio super recomendable. Precios razonables. Volveré para realizarme varios tratamientos.</blockquote>
-            <button class="review-more" type="button" aria-expanded="false">Leer reseña completa</button>
-            <div class="test-author">
-              <div class="author-av">LA</div>
-              <div class="author-info"><strong>Lucila Aparicio</strong><span>Reseña en Google Maps</span></div>
-            </div>
-          </article>
-        </div>
-        <div class="review-slide">
-          <article class="test-card">
-            <span class="google-badge"><span class="google-g">G</span> Google</span>
-            <span class="quote-mark">&quot;</span>
-            <span class="stars" aria-label="5 estrellas">★★★★★</span>
-            <blockquote class="review-text">Llegué con muchísimo miedo al dentista después de varias malas experiencias. Gracias a Carol, todo eso empezó a cambiar. Ha ido salvando piezas con una profesionalidad increíble. Es sincera, clara y te explica todo tal cual es. Me ha hecho perder el miedo al dentista. Y eso no tiene precio.</blockquote>
-            <button class="review-more" type="button" aria-expanded="false">Leer reseña completa</button>
-            <div class="test-author">
-              <div class="author-av">G</div>
-              <div class="author-info"><strong>Paciente de Google</strong><span>Reseña en Google Maps</span></div>
-            </div>
-          </article>
-        </div>
-        <div class="review-slide">
-          <article class="test-card">
-            <span class="google-badge"><span class="google-g">G</span> Google</span>
-            <span class="quote-mark">&quot;</span>
-            <span class="stars" aria-label="5 estrellas">★★★★★</span>
-            <blockquote class="review-text">Encantada con el trato. Carol, una gran profesional que te explica al detalle cada proceso. Con empatía y delicadeza, transmite una gran confianza. ¡Es un 10! Recomendable 100%.</blockquote>
-            <button class="review-more" type="button" aria-expanded="false">Leer reseña completa</button>
-            <div class="test-author">
-              <div class="author-av">YS</div>
-              <div class="author-info"><strong>Yolanda Sánchez</strong><span>Reseña en Google Maps</span></div>
-            </div>
-          </article>
-        </div>
-        <div class="review-slide">
-          <article class="test-card">
-            <span class="google-badge"><span class="google-g">G</span> Google</span>
-            <span class="quote-mark">&quot;</span>
-            <span class="stars" aria-label="5 estrellas">★★★★★</span>
-            <blockquote class="review-text">Estoy súper agradecido con la Dr. Gacén &amp; Serra, tuve que ir de urgencia un martes a las 21h de la noche y no dudaron en atenderme, han sido súper agradables y profesionales, se nota que tienen vocación por ayudar al paciente, es una suerte haber encontrado su clínica. No dudaré en recomendarla.</blockquote>
-            <button class="review-more" type="button" aria-expanded="false">Leer reseña completa</button>
-            <div class="test-author">
-              <div class="author-av">RG</div>
-              <div class="author-info"><strong>Rubén Gamero</strong><span>Reseña en Google Maps</span></div>
-            </div>
-          </article>
-        </div>
-        <div class="review-slide">
-          <article class="test-card">
-            <span class="google-badge"><span class="google-g">G</span> Google</span>
-            <span class="quote-mark">&quot;</span>
-            <span class="stars" aria-label="5 estrellas">★★★★★</span>
-            <blockquote class="review-text">Solo puedo darles las gracias. Desde el primer momento el trato ha sido increíble, cercanas, amables y muy profesionales. Se nota cuando alguien hace su trabajo con cariño y se preocupa de verdad por las personas. Nos ayudaron muchísimo en un momento complicado y han estado pendientes. Da muchísima tranquilidad encontrar un equipo así. ¡Sin duda, una clínica totalmente recomendable! Ya va a ser la nuestra de confianza :)</blockquote>
-            <button class="review-more" type="button" aria-expanded="false">Leer reseña completa</button>
-            <div class="test-author">
-              <div class="author-av">AC</div>
-              <div class="author-info"><strong>Adriana Campos</strong><span>Reseña en Google Maps</span></div>
-            </div>
-          </article>
-        </div>
-        <div class="review-slide">
-          <article class="test-card">
-            <span class="google-badge"><span class="google-g">G</span> Google</span>
-            <span class="quote-mark">&quot;</span>
-            <span class="stars" aria-label="5 estrellas">★★★★★</span>
-            <blockquote class="review-text">Por fin he encontrado mi clínica dental favorita. Una atención inmejorable, un trato como de casa y unas manos increíbles. Tanto mi hijo como yo estamos encantados. ¡Por muchos años! Os deseamos lo mejor.</blockquote>
-            <button class="review-more" type="button" aria-expanded="false">Leer reseña completa</button>
-            <div class="test-author">
-              <div class="author-av">RC</div>
-              <div class="author-info"><strong>Raquel Chaparro García</strong><span>Reseña en Google Maps</span></div>
-            </div>
-          </article>
-        </div>
-        <div class="review-slide">
-          <article class="test-card">
-            <span class="google-badge"><span class="google-g">G</span> Google</span>
-            <span class="quote-mark">&quot;</span>
-            <span class="stars" aria-label="5 estrellas">★★★★★</span>
-            <blockquote class="review-text">Me recomendaron esta clínica y ahora soy quien os la recomienda. Puedo deciros que ya he encontrado mi clínica de confianza.</blockquote>
-            <button class="review-more" type="button" aria-expanded="false">Leer reseña completa</button>
-            <div class="test-author">
-              <div class="author-av">IM</div>
-              <div class="author-info"><strong>Iván Martínez Gavaldà</strong><span>Reseña en Google Maps</span></div>
-            </div>
-          </article>
-        </div>
-        <div class="review-slide">
-          <article class="test-card">
-            <span class="google-badge"><span class="google-g">G</span> Google</span>
-            <span class="quote-mark">&quot;</span>
-            <span class="stars" aria-label="5 estrellas">★★★★★</span>
-                      <blockquote class="review-text">Como turista francesa de vacaciones en España, tuve la suerte de descubrir esta clínica dental tras sufrir un problema dental.
-              Pude conseguir cita para el día siguiente, lo cual fue un gran alivio. Todo salió a la perfección. Todo el equipo es encantador, muy profesional e increíblemente delicado. Se nota enseguida que trabajan con gran calma, precisión y amabilidad. ¡No sentí nada durante el tratamiento! Estoy realmente muy contenta de haber encontrado esta clínica dental. Probablemente me salvaron el resto de las vacaciones y evitaron que terminara mi viaje con un fuerte dolor de muelas. Muchísimas gracias a todo el equipo por su cálida bienvenida, su amabilidad y la calidad de su atención. Les deseo mucho éxito con su nueva clínica; ¡se lo merecen! ¡Gracias de nuevo y mis mejores deseos para todo el equipo!</blockquote>
-            <button class="review-more" type="button" aria-expanded="false">Leer reseña completa</button>
-            <div class="test-author">
-              <div class="author-av">PF</div>
-              <div class="author-info"><strong>Paciente francesa</strong><span>Reseña en Google Maps</span></div>
-            </div>
-          </article>
-        </div>
-        </div>
-      </div>
-      <button class="carousel-arrow carousel-next" type="button" aria-label="Reseñas siguientes">›</button>
+<div class="review-slide" data-platform="google"><article class="test-card"><span class="google-badge"><span class="google-g">G</span> Google</span><span class="quote-mark">&quot;</span><span class="stars" aria-label="5 estrellas">★★★★★</span><blockquote class="review-text">Excelente clínica ! Atención muy profesional, trato cercano y resultados impecables. Carolina y su equipo hacen que te sientas en confianza desde el primer momento. Muy recomendable.</blockquote><button class="review-more" type="button" aria-expanded="false">Leer reseña completa</button><div class="test-author"><div class="author-av">BO</div><div class="author-info"><strong>Bouchra</strong><span>Google · hace 4 días</span></div></div></article></div>
+<div class="review-slide" data-platform="google"><article class="test-card"><span class="google-badge"><span class="google-g">G</span> Google</span><span class="quote-mark">&quot;</span><span class="stars" aria-label="5 estrellas">★★★★★</span><blockquote class="review-text">Hola ! Encantado con el servicio y el trato recibido Profesionales , autoexigentes con la perfección y graciosas Un gusto haber sido atendido por tan bellas personas Sin duda , volveré y pondré mi seguridad dental en sus manos . Sinceramente agradecido</blockquote><button class="review-more" type="button" aria-expanded="false">Leer reseña completa</button><div class="test-author"><div class="author-av">PA</div><div class="author-info"><strong>Pablo Henrique Costa Castillo</strong><span>Google · hace 4 días</span></div></div></article></div>
+<div class="review-slide" data-platform="google"><article class="test-card"><span class="google-badge"><span class="google-g">G</span> Google</span><span class="quote-mark">&quot;</span><span class="stars" aria-label="5 estrellas">★★★★★</span><blockquote class="review-text">Muy , muy , muy recomendable, Por fin me he encontrado como en casa , y un equipo muy agradable y profesional. Resultados al momento y muy , muy satisfecho. Mil gracias chicas , nos vemos el día 22 . Un abrazo</blockquote><button class="review-more" type="button" aria-expanded="false">Leer reseña completa</button><div class="test-author"><div class="author-av">JO</div><div class="author-info"><strong>Joseantonio</strong><span>Google · hace 1 semana</span></div></div></article></div>
+<div class="review-slide" data-platform="google"><article class="test-card"><span class="google-badge"><span class="google-g">G</span> Google</span><span class="quote-mark">&quot;</span><span class="stars" aria-label="5 estrellas">★★★★★</span><blockquote class="review-text">Atención excelente desde el primer momento. Carol y todo su equipo son súper profesionales, cercanas y muy cuidadosas en cada detalle. Te explican todo con calma y transmiten mucha confianza. Las instalaciones son modernas y el trato es impecable. Sin duda, la mejor clínica dental de la zona. ¡Totalmente recomendable!</blockquote><button class="review-more" type="button" aria-expanded="false">Leer reseña completa</button><div class="test-author"><div class="author-av">MA</div><div class="author-info"><strong>Marga</strong><span>Google · hace 2 semanas</span></div></div></article></div>
+<div class="review-slide" data-platform="google"><article class="test-card"><span class="google-badge"><span class="google-g">G</span> Google</span><span class="quote-mark">&quot;</span><span class="stars" aria-label="5 estrellas">★★★★★</span><blockquote class="review-text">Hace un tiempo, tras una mala experiencia en otra clínica, decidí cambiar y no pude acertar más. Desde el primer día me sentí escuchada, comprendida y acompañada en cada paso del tratamiento. Carol es una profesional excepcional: cercana, paciente y muy perfeccionista. Se nota que ama su trabajo y que se preocupa de verdad por sus pacientes. […]</blockquote><button class="review-more" type="button" aria-expanded="false">Leer reseña completa</button><div class="test-author"><div class="author-av">AD</div><div class="author-info"><strong>Adriana</strong><span>Google · hace 2 semanas</span></div></div></article></div>
+<div class="review-slide" data-platform="google"><article class="test-card"><span class="google-badge"><span class="google-g">G</span> Google</span><span class="quote-mark">&quot;</span><span class="stars" aria-label="5 estrellas">★★★★★</span><blockquote class="review-text">Son increíbles! Trato cercano, familiar y muy profesional. Clínica de 10!!</blockquote><button class="review-more" type="button" aria-expanded="false">Leer reseña completa</button><div class="test-author"><div class="author-av">CR</div><div class="author-info"><strong>Cristina A.</strong><span>Google · hace 3 semanas</span></div></div></article></div>
+<div class="review-slide" data-platform="google"><article class="test-card"><span class="google-badge"><span class="google-g">G</span> Google</span><span class="quote-mark">&quot;</span><span class="stars" aria-label="5 estrellas">★★★★★</span><blockquote class="review-text">Tratamiento dental y estracion dientes más prótesis</blockquote><button class="review-more" type="button" aria-expanded="false">Leer reseña completa</button><div class="test-author"><div class="author-av">AN</div><div class="author-info"><strong>Antonio iengo</strong><span>Google · hace 5 semanas</span></div></div></article></div>
+<div class="review-slide" data-platform="google"><article class="test-card"><span class="google-badge"><span class="google-g">G</span> Google</span><span class="quote-mark">&quot;</span><span class="stars" aria-label="5 estrellas">★★★★★</span><blockquote class="review-text">Mi primera visita ha sido una experiencia excelente. Una gran profesional, muy amable y cercana, que te explica todo con claridad y paciencia. Se nota su dedicación y pasión por lo que hace. Sin duda, seguiré confiando en ella para mis tratamientos. ¡Totalmente recomendable!</blockquote><button class="review-more" type="button" aria-expanded="false">Leer reseña completa</button><div class="test-author"><div class="author-av">EM</div><div class="author-info"><strong>Emy Gallego</strong><span>Google · hace 6 semanas</span></div></div></article></div>
+<div class="review-slide" data-platform="google"><article class="test-card"><span class="google-badge"><span class="google-g">G</span> Google</span><span class="quote-mark">&quot;</span><span class="stars" aria-label="5 estrellas">★★★★★</span><blockquote class="review-text">He ido por un empaste i me a tratado súper bien mui simpáticas recomendado al 100x100 gracias por el trato</blockquote><button class="review-more" type="button" aria-expanded="false">Leer reseña completa</button><div class="test-author"><div class="author-av">RA</div><div class="author-info"><strong>Rafael salazar</strong><span>Google · hace 6 semanas</span></div></div></article></div>
+<div class="review-slide" data-platform="google"><article class="test-card"><span class="google-badge"><span class="google-g">G</span> Google</span><span class="quote-mark">&quot;</span><span class="stars" aria-label="5 estrellas">★★★★★</span><blockquote class="review-text">Trato inmejorable ,la primera vez que me empastan sin anestesia y la experiencia genial super recomendable</blockquote><button class="review-more" type="button" aria-expanded="false">Leer reseña completa</button><div class="test-author"><div class="author-av">CA</div><div class="author-info"><strong>Carlos capuz cancer</strong><span>Google · hace 7 semanas</span></div></div></article></div>
+<div class="review-slide" data-platform="google"><article class="test-card"><span class="google-badge"><span class="google-g">G</span> Google</span><span class="quote-mark">&quot;</span><span class="stars" aria-label="5 estrellas">★★★★★</span><blockquote class="review-text">Muy buena atención, mucha confianza, amabilidad, te explican todo muy bien.</blockquote><button class="review-more" type="button" aria-expanded="false">Leer reseña completa</button><div class="test-author"><div class="author-av">ÁN</div><div class="author-info"><strong>Ángeles</strong><span>Google · hace 7 semanas</span></div></div></article></div>
+<div class="review-slide" data-platform="google"><article class="test-card"><span class="google-badge"><span class="google-g">G</span> Google</span><span class="quote-mark">&quot;</span><span class="stars" aria-label="5 estrellas">★★★★★</span><blockquote class="review-text">Me fue super, las chicas son muy amables y atentas, tendré que volver a terminar lo que me falta, pero estoy seguro que será de nuevo una muy buena experiencia. Gracias por el trato obviamente me sentí cómodo.</blockquote><button class="review-more" type="button" aria-expanded="false">Leer reseña completa</button><div class="test-author"><div class="author-av">JU</div><div class="author-info"><strong>Juan E P M</strong><span>Google · hace 7 semanas</span></div></div></article></div>
+<div class="review-slide" data-platform="google"><article class="test-card"><span class="google-badge"><span class="google-g">G</span> Google</span><span class="quote-mark">&quot;</span><span class="stars" aria-label="5 estrellas">★★★★★</span><blockquote class="review-text">Una visita muy agradable, muy profesionales, te explican todo muy bien con claridad, te dan confianza para poder preguntar dudas. Desde el primer momento me sentí bien tratada y muy cómoda en la consulta. Estoy muy contenta de haber encontrado una clínica dental así. Gracias chicas!</blockquote><button class="review-more" type="button" aria-expanded="false">Leer reseña completa</button><div class="test-author"><div class="author-av">EP</div><div class="author-info"><strong>E.P</strong><span>Google · hace 8 semanas</span></div></div></article></div>
+<div class="review-slide" data-platform="google"><article class="test-card"><span class="google-badge"><span class="google-g">G</span> Google</span><span class="quote-mark">&quot;</span><span class="stars" aria-label="5 estrellas">★★★★★</span><blockquote class="review-text">Tuve el placer de ser atendida por Carol, una odontóloga excepcional que combina profesionalismo, dedicación y un trato humano incomparable. Desde el primer momento, me hizo sentir en confianza y cómoda, explicándome cada paso del tratamiento con claridad y paciencia. Su atención al detalle y su compromiso con la salud dental son admirables. […]</blockquote><button class="review-more" type="button" aria-expanded="false">Leer reseña completa</button><div class="test-author"><div class="author-av">LU</div><div class="author-info"><strong>Lumi Ionela</strong><span>Google · hace 9 semanas</span></div></div></article></div>
+<div class="review-slide" data-platform="google"><article class="test-card"><span class="google-badge"><span class="google-g">G</span> Google</span><span class="quote-mark">&quot;</span><span class="stars" aria-label="5 estrellas">★★★★★</span><blockquote class="review-text">Buen profesional, nos atendio correctamente explica todo antes y durante la intervención y muy agradable Recomiendo 100%</blockquote><button class="review-more" type="button" aria-expanded="false">Leer reseña completa</button><div class="test-author"><div class="author-av">DE</div><div class="author-info"><strong>Debora</strong><span>Google · hace 9 semanas</span></div></div></article></div>
+<div class="review-slide" data-platform="google"><article class="test-card"><span class="google-badge"><span class="google-g">G</span> Google</span><span class="quote-mark">&quot;</span><span class="stars" aria-label="5 estrellas">★★★★★</span><blockquote class="review-text">Profesionalidad, trato cercano y excelentes resultados. Clínica muy moderna y acogedora. La recomiendo totalmente.</blockquote><button class="review-more" type="button" aria-expanded="false">Leer reseña completa</button><div class="test-author"><div class="author-av">FE</div><div class="author-info"><strong>Fernando</strong><span>Google · hace 10 semanas</span></div></div></article></div>
+<div class="review-slide" data-platform="google"><article class="test-card"><span class="google-badge"><span class="google-g">G</span> Google</span><span class="quote-mark">&quot;</span><span class="stars" aria-label="5 estrellas">★★★★★</span><blockquote class="review-text">He tenido la suerte de conocer a Carol y su equipo y estoy muy contento con el tratamiento recibido, muy profesionales y se nota que tienen mucha experiencia. La clínica es moderna y agradable, con un trato cercano y personalizado. Totalmente recomendable.</blockquote><button class="review-more" type="button" aria-expanded="false">Leer reseña completa</button><div class="test-author"><div class="author-av">SE</div><div class="author-info"><strong>Sebastià</strong><span>Google · hace 10 semanas</span></div></div></article></div>
+<div class="review-slide" data-platform="google"><article class="test-card"><span class="google-badge"><span class="google-g">G</span> Google</span><span class="quote-mark">&quot;</span><span class="stars" aria-label="5 estrellas">★★★★★</span><blockquote class="review-text">Muy contento con el trato y el servicio recibido. El equipo es profesional, cercano y atento. La clínica es moderna y transmite mucha confianza. Sin duda, totalmente recomendable.</blockquote><button class="review-more" type="button" aria-expanded="false">Leer reseña completa</button><div class="test-author"><div class="author-av">JA</div><div class="author-info"><strong>Jaime</strong><span>Google · hace 10 semanas</span></div></div></article></div>
+<div class="review-slide" data-platform="google"><article class="test-card"><span class="google-badge"><span class="google-g">G</span> Google</span><span class="quote-mark">&quot;</span><span class="stars" aria-label="5 estrellas">★★★★★</span><blockquote class="review-text">Fui a hacerme una limpieza dental y la experiencia fue excelente. Carol es muy profesional y cercana, me explicó todo con calma y me dio mucha confianza. La clínica es moderna y acogedora, y todo el equipo es muy amable. Sin duda, la recomiendo.</blockquote><button class="review-more" type="button" aria-expanded="false">Leer reseña completa</button><div class="test-author"><div class="author-av">MA</div><div class="author-info"><strong>María</strong><span>Google · hace 11 semanas</span></div></div></article></div>
+<div class="review-slide" data-platform="google"><article class="test-card"><span class="google-badge"><span class="google-g">G</span> Google</span><span class="quote-mark">&quot;</span><span class="stars" aria-label="5 estrellas">★★★★★</span><blockquote class="review-text">Increíble!! Desde que entras por la puerta te reciben con una gran sonrisa y te hacen sentir como en casa, el trato es muy cercano y la profesionalidad de 10, lo recomiendo mucho, yo desde luego no cambio de dentista!! La clínica es muy bonita y moderna, todo impecable […]</blockquote><button class="review-more" type="button" aria-expanded="false">Leer reseña completa</button><div class="test-author"><div class="author-av">ES</div><div class="author-info"><strong>estefania lopez</strong><span>Google · hace 14 semanas</span></div></div></article></div>
+<div class="review-slide" data-platform="google"><article class="test-card"><span class="google-badge"><span class="google-g">G</span> Google</span><span class="quote-mark">&quot;</span><span class="stars" aria-label="5 estrellas">★★★★★</span><blockquote class="review-text">Carolina me hizo un blanqueamiento dental y estoy encantada con el resultado. Muy profesional, cercana y te explica todo con detalle. La clínica es moderna y el trato excelente. ¡La recomiendo totalmente!</blockquote><button class="review-more" type="button" aria-expanded="false">Leer reseña completa</button><div class="test-author"><div class="author-av">SO</div><div class="author-info"><strong>Sousou</strong><span>Google · hace 15 semanas</span></div></div></article></div>
+<div class="review-slide" data-platform="google"><article class="test-card"><span class="google-badge"><span class="google-g">G</span> Google</span><span class="quote-mark">&quot;</span><span class="stars" aria-label="5 estrellas">★★★★★</span><blockquote class="review-text">Fui a hacerme una limpieza dental y salí encantada. Carol es muy profesional y cercana, me explicó todo con calma y se nota que le gusta su trabajo. La clínica es moderna, limpia y acogedora, y todo el equipo te trata genial. Sin duda, la recomiendo totalmente. […]</blockquote><button class="review-more" type="button" aria-expanded="false">Leer reseña completa</button><div class="test-author"><div class="author-av">YO</div><div class="author-info"><strong>Yolanda</strong><span>Google · hace 15 semanas</span></div></div></article></div>
+<div class="review-slide" data-platform="google"><article class="test-card"><span class="google-badge"><span class="google-g">G</span> Google</span><span class="quote-mark">&quot;</span><span class="stars" aria-label="5 estrellas">★★★★★</span><blockquote class="review-text">Un trato excelente y muy profesional. La clínica es moderna y acogedora, y todo el equipo transmite mucha confianza. Totalmente recomendable.</blockquote><button class="review-more" type="button" aria-expanded="false">Leer reseña completa</button><div class="test-author"><div class="author-av">CA</div><div class="author-info"><strong>Carmina</strong><span>Google · hace 16 semanas</span></div></div></article></div>
+<div class="review-slide" data-platform="google"><article class="test-card"><span class="google-badge"><span class="google-g">G</span> Google</span><span class="quote-mark">&quot;</span><span class="stars" aria-label="5 estrellas">★★★★★</span><blockquote class="review-text">Excelente atención y trato. La clínica es moderna y el equipo muy profesional. Muy recomendable.</blockquote><button class="review-more" type="button" aria-expanded="false">Leer reseña completa</button><div class="test-author"><div class="author-av">VI</div><div class="author-info"><strong>Victor</strong><span>Google · hace 16 semanas</span></div></div></article></div>
+<div class="review-slide" data-platform="google"><article class="test-card"><span class="google-badge"><span class="google-g">G</span> Google</span><span class="quote-mark">&quot;</span><span class="stars" aria-label="5 estrellas">★★★★★</span><blockquote class="review-text">Excelente atención, muy profesional y cercana. La clínica es moderna y el trato impecable. Muy recomendable.</blockquote><button class="review-more" type="button" aria-expanded="false">Leer reseña completa</button><div class="test-author"><div class="author-av">JO</div><div class="author-info"><strong>Joana</strong><span>Google · hace 17 semanas</span></div></div></article></div>
+<div class="review-slide" data-platform="google"><article class="test-card"><span class="google-badge"><span class="google-g">G</span> Google</span><span class="quote-mark">&quot;</span><span class="stars" aria-label="5 estrellas">★★★★★</span><blockquote class="review-text">Excelente trato y servicio. Me hicieron una limpieza dental y fue una experiencia muy agradable. Carol es muy profesional y cercana, y todo el equipo es muy amable. La clínica es moderna y acogedora. La recomiendo totalmente. […]</blockquote><button class="review-more" type="button" aria-expanded="false">Leer reseña completa</button><div class="test-author"><div class="author-av">TR</div><div class="author-info"><strong>Trudy</strong><span>Google · hace 17 semanas</span></div></div></article></div>
+<div class="review-slide" data-platform="google"><article class="test-card"><span class="google-badge"><span class="google-g">G</span> Google</span><span class="quote-mark">&quot;</span><span class="stars" aria-label="5 estrellas">★★★★★</span><blockquote class="review-text">Soy un turista de Francia y tuve una emergencia dental durante mis vacaciones en Cambrils. Carol y su equipo me atendieron rápidamente y con gran profesionalidad. Me explicaron todo con claridad y me sentí muy bien atendido. La clínica es moderna y el trato excelente. Muy recomendable. […]</blockquote><button class="review-more" type="button" aria-expanded="false">Leer reseña completa</button><div class="test-author"><div class="author-av">LC</div><div class="author-info"><strong>L C</strong><span>Google · hace 17 semanas</span></div></div></article></div>
+<div class="review-slide" data-platform="google"><article class="test-card"><span class="google-badge"><span class="google-g">G</span> Google</span><span class="quote-mark">&quot;</span><span class="stars" aria-label="5 estrellas">★★★★★</span><blockquote class="review-text">Excelente clínica, trato muy cercano y profesional. Carol explica todo con detalle y transmite mucha confianza. Muy recomendable.</blockquote><button class="review-more" type="button" aria-expanded="false">Leer reseña completa</button><div class="test-author"><div class="author-av">CG</div><div class="author-info"><strong>C G V</strong><span>Google · hace 17 semanas</span></div></div></article></div>
+<div class="review-slide" data-platform="doctoralia"><article class="test-card"><span class="google-badge"><span class="google-g">D</span> Doctoralia</span><span class="quote-mark">&quot;</span><span class="stars" aria-label="5 estrellas">★★★★★</span><blockquote class="review-text">Hola ! Encantado con el servicio y el trato recibido Profesionales , autoexigentes con la perfección y graciosas Un gusto haber sido atendido por tan bellas personas Sin duda , volveré y pondré mi seguridad dental en sus manos . Sinceramente agradecido</blockquote><button class="review-more" type="button" aria-expanded="false">Leer reseña completa</button><div class="test-author"><div class="author-av">PA</div><div class="author-info"><strong>Pablo Henrique Costa Castillo</strong><span>Doctoralia · 23 de diciembre de 2026</span></div></div></article></div>
+<div class="review-slide" data-platform="doctoralia"><article class="test-card"><span class="google-badge"><span class="google-g">D</span> Doctoralia</span><span class="quote-mark">&quot;</span><span class="stars" aria-label="5 estrellas">★★★★★</span><blockquote class="review-text">Muy , muy , muy recomendable, Por fin me he encontrado como en casa , y un equipo muy agradable y profesional. Resultados al momento y muy , muy satisfecho. Mil gracias chicas , nos vemos el día 22 . Un abrazo</blockquote><button class="review-more" type="button" aria-expanded="false">Leer reseña completa</button><div class="test-author"><div class="author-av">JO</div><div class="author-info"><strong>Joseantonio</strong><span>Doctoralia · 15 de diciembre de 2026</span></div></div></article></div>
+<div class="review-slide" data-platform="doctoralia"><article class="test-card"><span class="google-badge"><span class="google-g">D</span> Doctoralia</span><span class="quote-mark">&quot;</span><span class="stars" aria-label="5 estrellas">★★★★★</span><blockquote class="review-text">Me fue super, las chicas son muy amables y atentas, tendré que volver a terminar lo que me falta, pero estoy seguro que será de nuevo una muy buena experiencia. Gracias por el trato obviamente me sentí cómodo.</blockquote><button class="review-more" type="button" aria-expanded="false">Leer reseña completa</button><div class="test-author"><div class="author-av">JU</div><div class="author-info"><strong>Juan E.P.M</strong><span>Doctoralia · 1 de diciembre de 2026</span></div></div></article></div>
+<div class="review-slide" data-platform="doctoralia"><article class="test-card"><span class="google-badge"><span class="google-g">D</span> Doctoralia</span><span class="quote-mark">&quot;</span><span class="stars" aria-label="5 estrellas">★★★★★</span><blockquote class="review-text">Es muy atenta y profesional, sabe lo que hace y te indica todas las pidibilidades del tratamiento a realizar, te da confianza.</blockquote><button class="review-more" type="button" aria-expanded="false">Leer reseña completa</button><div class="test-author"><div class="author-av">IS</div><div class="author-info"><strong>Isabel Martín Carrasco</strong><span>Doctoralia · 1 de diciembre de 2026</span></div></div></article></div>
+<div class="review-slide" data-platform="doctoralia"><article class="test-card"><span class="google-badge"><span class="google-g">D</span> Doctoralia</span><span class="quote-mark">&quot;</span><span class="stars" aria-label="5 estrellas">★★★★★</span><blockquote class="review-text">Mi primera visita ha sido una experiencia excelente. Una gran profesional, muy amable y cercana, que te explica todo con claridad y paciencia. Se nota su dedicación y pasión por lo que hace. Sin duda, seguiré confiando en ella para mis tratamientos. ¡Totalmente recomendable!</blockquote><button class="review-more" type="button" aria-expanded="false">Leer reseña completa</button><div class="test-author"><div class="author-av">EM</div><div class="author-info"><strong>Emy Gallego</strong><span>Doctoralia · 17 de noviembre de 2026</span></div></div></article></div>
+<div class="review-slide" data-platform="doctoralia"><article class="test-card"><span class="google-badge"><span class="google-g">D</span> Doctoralia</span><span class="quote-mark">&quot;</span><span class="stars" aria-label="5 estrellas">★★★★★</span><blockquote class="review-text">Tratamiento dental y estracion dientes más prótesis</blockquote><button class="review-more" type="button" aria-expanded="false">Leer reseña completa</button><div class="test-author"><div class="author-av">AN</div><div class="author-info"><strong>Antonio iengo</strong><span>Doctoralia · 14 de noviembre de 2026</span></div></div></article></div>
+<div class="review-slide" data-platform="doctoralia"><article class="test-card"><span class="google-badge"><span class="google-g">D</span> Doctoralia</span><span class="quote-mark">&quot;</span><span class="stars" aria-label="5 estrellas">★★★★★</span><blockquote class="review-text">He ido por un empaste i me a tratado súper bien mui simpáticas recomendado al 100x100 gracias por el trato</blockquote><button class="review-more" type="button" aria-expanded="false">Leer reseña completa</button><div class="test-author"><div class="author-av">RA</div><div class="author-info"><strong>Rafael salazar</strong><span>Doctoralia · 11 de noviembre de 2026</span></div></div></article></div>
+<div class="review-slide" data-platform="doctoralia"><article class="test-card"><span class="google-badge"><span class="google-g">D</span> Doctoralia</span><span class="quote-mark">&quot;</span><span class="stars" aria-label="5 estrellas">★★★★★</span><blockquote class="review-text">Fui por una higiene bucal, me trataron muy bien, y la recomiendo 100% es muy atenta y muy buena doctora.</blockquote><button class="review-more" type="button" aria-expanded="false">Leer reseña completa</button><div class="test-author"><div class="author-av">CA</div><div class="author-info"><strong>Carla SF</strong><span>Doctoralia · 10 de noviembre de 2026</span></div></div></article></div>
+<div class="review-slide" data-platform="doctoralia"><article class="test-card"><span class="google-badge"><span class="google-g">D</span> Doctoralia</span><span class="quote-mark">&quot;</span><span class="stars" aria-label="5 estrellas">★★★★★</span><blockquote class="review-text">Buen profesional, nos atendio correctamente explica todo antes y durante la intervención y muy agradable Recomiendo 100%</blockquote><button class="review-more" type="button" aria-expanded="false">Leer reseña completa</button><div class="test-author"><div class="author-av">DE</div><div class="author-info"><strong>Debora</strong><span>Doctoralia · 6 de noviembre de 2026</span></div></div></article></div>
+<div class="review-slide" data-platform="doctoralia"><article class="test-card"><span class="google-badge"><span class="google-g">D</span> Doctoralia</span><span class="quote-mark">&quot;</span><span class="stars" aria-label="5 estrellas">★★★★★</span><blockquote class="review-text">Trato inmejorable ,la primera vez que me empastan sin anestesia y la experiencia genial super recomendable</blockquote><button class="review-more" type="button" aria-expanded="false">Leer reseña completa</button><div class="test-author"><div class="author-av">CA</div><div class="author-info"><strong>Carlos capuz cancer</strong><span>Doctoralia · 6 de noviembre de 2026</span></div></div></article></div>
+<div class="review-slide" data-platform="doctoralia"><article class="test-card"><span class="google-badge"><span class="google-g">D</span> Doctoralia</span><span class="quote-mark">&quot;</span><span class="stars" aria-label="4 estrellas">★★★★☆</span><blockquote class="review-text">Muy buena atención, mucha confianza, amabilidad, te explican todo muy bien. La clínica es moderna y el equipo muy profesional. Me sentí muy cómoda durante todo el tratamiento y sin duda volveré. […]</blockquote><button class="review-more" type="button" aria-expanded="false">Leer reseña completa</button><div class="test-author"><div class="author-av">ÁN</div><div class="author-info"><strong>Ángeles</strong><span>Doctoralia · 4 de noviembre de 2026</span></div></div></article></div>
+<div class="review-slide" data-platform="doctoralia"><article class="test-card"><span class="google-badge"><span class="google-g">D</span> Doctoralia</span><span class="quote-mark">&quot;</span><span class="stars" aria-label="5 estrellas">★★★★★</span><blockquote class="review-text">Muy buena atención, trato cercano y profesional. Muy recomendable.</blockquote><button class="review-more" type="button" aria-expanded="false">Leer reseña completa</button><div class="test-author"><div class="author-av">OK</div><div class="author-info"><strong>Oksana</strong><span>Doctoralia · 4 de noviembre de 2026</span></div></div></article></div>
+<div class="review-slide" data-platform="doctoralia"><article class="test-card"><span class="google-badge"><span class="google-g">D</span> Doctoralia</span><span class="quote-mark">&quot;</span><span class="stars" aria-label="5 estrellas">★★★★★</span><blockquote class="review-text">He tenido la suerte de conocer a Carol y su equipo y estoy muy contento con el tratamiento recibido, muy profesionales y se nota que tienen mucha experiencia. La clínica es moderna y agradable, con un trato cercano y personalizado. Totalmente recomendable.</blockquote><button class="review-more" type="button" aria-expanded="false">Leer reseña completa</button><div class="test-author"><div class="author-av">SE</div><div class="author-info"><strong>Sebastià</strong><span>Doctoralia · 3 de noviembre de 2026</span></div></div></article></div>
+<div class="review-slide" data-platform="doctoralia"><article class="test-card"><span class="google-badge"><span class="google-g">D</span> Doctoralia</span><span class="quote-mark">&quot;</span><span class="stars" aria-label="5 estrellas">★★★★★</span><blockquote class="review-text">Trato excelente y muy profesional. Muy recomendable.</blockquote><button class="review-more" type="button" aria-expanded="false">Leer reseña completa</button><div class="test-author"><div class="author-av">MH</div><div class="author-info"><strong>M H M</strong><span>Doctoralia · 31 de octubre de 2026</span></div></div></article></div>
+<div class="review-slide" data-platform="doctoralia"><article class="test-card"><span class="google-badge"><span class="google-g">D</span> Doctoralia</span><span class="quote-mark">&quot;</span><span class="stars" aria-label="5 estrellas">★★★★★</span><blockquote class="review-text">Muy buena experiencia, trato cercano y profesional.</blockquote><button class="review-more" type="button" aria-expanded="false">Leer reseña completa</button><div class="test-author"><div class="author-av">IC</div><div class="author-info"><strong>I C M</strong><span>Doctoralia · 31 de octubre de 2026</span></div></div></article></div>
+<div class="review-slide" data-platform="doctoralia"><article class="test-card"><span class="google-badge"><span class="google-g">D</span> Doctoralia</span><span class="quote-mark">&quot;</span><span class="stars" aria-label="5 estrellas">★★★★★</span><blockquote class="review-text">Muy buen trato y profesionalidad. Recomendable.</blockquote><button class="review-more" type="button" aria-expanded="false">Leer reseña completa</button><div class="test-author"><div class="author-av">JO</div><div class="author-info"><strong>Jose</strong><span>Doctoralia · 30 de octubre de 2026</span></div></div></article></div>
+<div class="review-slide" data-platform="doctoralia"><article class="test-card"><span class="google-badge"><span class="google-g">D</span> Doctoralia</span><span class="quote-mark">&quot;</span><span class="stars" aria-label="5 estrellas">★★★★★</span><blockquote class="review-text">Excelente atención y trato. Muy recomendable.</blockquote><button class="review-more" type="button" aria-expanded="false">Leer reseña completa</button><div class="test-author"><div class="author-av">KD</div><div class="author-info"><strong>K D</strong><span>Doctoralia · 30 de octubre de 2026</span></div></div></article></div>
+<div class="review-slide" data-platform="doctoralia"><article class="test-card"><span class="google-badge"><span class="google-g">D</span> Doctoralia</span><span class="quote-mark">&quot;</span><span class="stars" aria-label="5 estrellas">★★★★★</span><blockquote class="review-text">Carolina me hizo un blanqueamiento dental y estoy encantada con el resultado. Muy profesional, cercana y te explica todo con detalle. La clínica es moderna y el trato excelente. ¡La recomiendo totalmente!</blockquote><button class="review-more" type="button" aria-expanded="false">Leer reseña completa</button><div class="test-author"><div class="author-av">SO</div><div class="author-info"><strong>Sousou</strong><span>Doctoralia · 29 de octubre de 2026</span></div></div></article></div>
+<div class="review-slide" data-platform="doctoralia"><article class="test-card"><span class="google-badge"><span class="google-g">D</span> Doctoralia</span><span class="quote-mark">&quot;</span><span class="stars" aria-label="5 estrellas">★★★★★</span><blockquote class="review-text">Muy buena atención y trato cercano.</blockquote><button class="review-more" type="button" aria-expanded="false">Leer reseña completa</button><div class="test-author"><div class="author-av">MM</div><div class="author-info"><strong>M. m. p.</strong><span>Doctoralia · 28 de octubre de 2026</span></div></div></article></div>
+<div class="review-slide" data-platform="doctoralia"><article class="test-card"><span class="google-badge"><span class="google-g">D</span> Doctoralia</span><span class="quote-mark">&quot;</span><span class="stars" aria-label="5 estrellas">★★★★★</span><blockquote class="review-text">Profesionalidad, trato cercano y excelentes resultados. Clínica muy moderna y acogedora. La recomiendo totalmente.</blockquote><button class="review-more" type="button" aria-expanded="false">Leer reseña completa</button><div class="test-author"><div class="author-av">FE</div><div class="author-info"><strong>Fernando</strong><span>Doctoralia · 27 de octubre de 2026</span></div></div></article></div>
+<div class="review-slide" data-platform="doctoralia"><article class="test-card"><span class="google-badge"><span class="google-g">D</span> Doctoralia</span><span class="quote-mark">&quot;</span><span class="stars" aria-label="5 estrellas">★★★★★</span><blockquote class="review-text">Excelente clínica ! Atención muy profesional, trato cercano y resultados impecables. Carolina y su equipo hacen que te sientas en confianza desde el primer momento. Muy recomendable.</blockquote><button class="review-more" type="button" aria-expanded="false">Leer reseña completa</button><div class="test-author"><div class="author-av">BO</div><div class="author-info"><strong>Bouchra</strong><span>Doctoralia · 27 de octubre de 2026</span></div></div></article></div>
+<div class="review-slide" data-platform="doctoralia"><article class="test-card"><span class="google-badge"><span class="google-g">D</span> Doctoralia</span><span class="quote-mark">&quot;</span><span class="stars" aria-label="5 estrellas">★★★★★</span><blockquote class="review-text">Muy buena experiencia. Carol es muy profesional y cercana, te explica todo con claridad y transmite mucha confianza. La clínica es moderna y el trato excelente.</blockquote><button class="review-more" type="button" aria-expanded="false">Leer reseña completa</button><div class="test-author"><div class="author-av">NG</div><div class="author-info"><strong>N. G</strong><span>Doctoralia · 24 de octubre de 2026</span></div></div></article></div>
+<div class="review-slide" data-platform="doctoralia"><article class="test-card"><span class="google-badge"><span class="google-g">D</span> Doctoralia</span><span class="quote-mark">&quot;</span><span class="stars" aria-label="5 estrellas">★★★★★</span><blockquote class="review-text">Fui a hacerme una limpieza dental y la experiencia fue excelente. Carol es muy profesional y cercana, me explicó todo con calma y me dio mucha confianza. La clínica es moderna y acogedora, y todo el equipo es muy amable. Sin duda, la recomiendo.</blockquote><button class="review-more" type="button" aria-expanded="false">Leer reseña completa</button><div class="test-author"><div class="author-av">MA</div><div class="author-info"><strong>María</strong><span>Doctoralia · 23 de octubre de 2026</span></div></div></article></div>
+<div class="review-slide" data-platform="doctoralia"><article class="test-card"><span class="google-badge"><span class="google-g">D</span> Doctoralia</span><span class="quote-mark">&quot;</span><span class="stars" aria-label="5 estrellas">★★★★★</span><blockquote class="review-text">Muy contenta con el trato y el servicio. Carol es muy profesional y cercana, y todo el equipo te hace sentir cómoda desde el primer momento. La clínica es moderna y acogedora. Muy recomendable.</blockquote><button class="review-more" type="button" aria-expanded="false">Leer reseña completa</button><div class="test-author"><div class="author-av">CA</div><div class="author-info"><strong>Catalina</strong><span>Doctoralia · 22 de octubre de 2026</span></div></div></article></div>
+<div class="review-slide" data-platform="doctoralia"><article class="test-card"><span class="google-badge"><span class="google-g">D</span> Doctoralia</span><span class="quote-mark">&quot;</span><span class="stars" aria-label="5 estrellas">★★★★★</span><blockquote class="review-text">Excelente atención y trato muy cercano.</blockquote><button class="review-more" type="button" aria-expanded="false">Leer reseña completa</button><div class="test-author"><div class="author-av">MS</div><div class="author-info"><strong>Ms</strong><span>Doctoralia · 21 de octubre de 2026</span></div></div></article></div>
+<div class="review-slide" data-platform="doctoralia"><article class="test-card"><span class="google-badge"><span class="google-g">D</span> Doctoralia</span><span class="quote-mark">&quot;</span><span class="stars" aria-label="5 estrellas">★★★★★</span><blockquote class="review-text">Un trato excelente y muy profesional. La clínica es moderna y acogedora, y todo el equipo transmite mucha confianza. Totalmente recomendable.</blockquote><button class="review-more" type="button" aria-expanded="false">Leer reseña completa</button><div class="test-author"><div class="author-av">CA</div><div class="author-info"><strong>Carmina</strong><span>Doctoralia · 20 de octubre de 2026</span></div></div></article></div>
+<div class="review-slide" data-platform="doctoralia"><article class="test-card"><span class="google-badge"><span class="google-g">D</span> Doctoralia</span><span class="quote-mark">&quot;</span><span class="stars" aria-label="5 estrellas">★★★★★</span><blockquote class="review-text">Excelente atención y trato. La clínica es moderna y el equipo muy profesional. Muy recomendable.</blockquote><button class="review-more" type="button" aria-expanded="false">Leer reseña completa</button><div class="test-author"><div class="author-av">VI</div><div class="author-info"><strong>Victor</strong><span>Doctoralia · 20 de octubre de 2026</span></div></div></article></div>
+<div class="review-slide" data-platform="doctoralia"><article class="test-card"><span class="google-badge"><span class="google-g">D</span> Doctoralia</span><span class="quote-mark">&quot;</span><span class="stars" aria-label="5 estrellas">★★★★★</span><blockquote class="review-text">Excelente clínica, trato muy cercano y profesional. Carol explica todo con detalle y transmite mucha confianza. Muy recomendable.</blockquote><button class="review-more" type="button" aria-expanded="false">Leer reseña completa</button><div class="test-author"><div class="author-av">CG</div><div class="author-info"><strong>C. G. V.</strong><span>Doctoralia · 16 de octubre de 2026</span></div></div></article></div>
+<div class="review-slide" data-platform="doctoralia"><article class="test-card"><span class="google-badge"><span class="google-g">D</span> Doctoralia</span><span class="quote-mark">&quot;</span><span class="stars" aria-label="5 estrellas">★★★★★</span><blockquote class="review-text">Muy buena atención, trato cercano y profesional.</blockquote><button class="review-more" type="button" aria-expanded="false">Leer reseña completa</button><div class="test-author"><div class="author-av">AN</div><div class="author-info"><strong>Ana</strong><span>Doctoralia · 15 de octubre de 2026</span></div></div></article></div>
+<div class="review-slide" data-platform="doctoralia"><article class="test-card"><span class="google-badge"><span class="google-g">D</span> Doctoralia</span><span class="quote-mark">&quot;</span><span class="stars" aria-label="5 estrellas">★★★★★</span><blockquote class="review-text">Trato excelente y mucha profesionalidad. Muy recomendable.</blockquote><button class="review-more" type="button" aria-expanded="false">Leer reseña completa</button><div class="test-author"><div class="author-av">ES</div><div class="author-info"><strong>Ester</strong><span>Doctoralia · 14 de octubre de 2026</span></div></div></article></div>
+<div class="review-slide" data-platform="doctoralia"><article class="test-card"><span class="google-badge"><span class="google-g">D</span> Doctoralia</span><span class="quote-mark">&quot;</span><span class="stars" aria-label="5 estrellas">★★★★★</span><blockquote class="review-text">Muy contenta con la atención recibida. Muy recomendable.</blockquote><button class="review-more" type="button" aria-expanded="false">Leer reseña completa</button><div class="test-author"><div class="author-av">SA</div><div class="author-info"><strong>Sandra</strong><span>Doctoralia · 13 de octubre de 2026</span></div></div></article></div>
+<div class="review-slide" data-platform="doctoralia"><article class="test-card"><span class="google-badge"><span class="google-g">D</span> Doctoralia</span><span class="quote-mark">&quot;</span><span class="stars" aria-label="5 estrellas">★★★★★</span><blockquote class="review-text">Excelente trato y profesionalidad.</blockquote><button class="review-more" type="button" aria-expanded="false">Leer reseña completa</button><div class="test-author"><div class="author-av">MA</div><div class="author-info"><strong>Marian</strong><span>Doctoralia · 10 de octubre de 2026</span></div></div></article></div>
+<div class="review-slide" data-platform="doctoralia"><article class="test-card"><span class="google-badge"><span class="google-g">D</span> Doctoralia</span><span class="quote-mark">&quot;</span><span class="stars" aria-label="5 estrellas">★★★★★</span><blockquote class="review-text">Muy buena experiencia, trato cercano.</blockquote><button class="review-more" type="button" aria-expanded="false">Leer reseña completa</button><div class="test-author"><div class="author-av">MF</div><div class="author-info"><strong>M. F.</strong><span>Doctoralia · 9 de octubre de 2026</span></div></div></article></div>
+<div class="review-slide" data-platform="doctoralia"><article class="test-card"><span class="google-badge"><span class="google-g">D</span> Doctoralia</span><span class="quote-mark">&quot;</span><span class="stars" aria-label="5 estrellas">★★★★★</span><blockquote class="review-text">Atención excelente y trato muy profesional.</blockquote><button class="review-more" type="button" aria-expanded="false">Leer reseña completa</button><div class="test-author"><div class="author-av">MA</div><div class="author-info"><strong>Maite</strong><span>Doctoralia · 8 de octubre de 2026</span></div></div></article></div>
+<div class="review-slide" data-platform="doctoralia"><article class="test-card"><span class="google-badge"><span class="google-g">D</span> Doctoralia</span><span class="quote-mark">&quot;</span><span class="stars" aria-label="5 estrellas">★★★★★</span><blockquote class="review-text">Excelente atención, muy profesional y cercana. La clínica es moderna y el trato impecable. Muy recomendable.</blockquote><button class="review-more" type="button" aria-expanded="false">Leer reseña completa</button><div class="test-author"><div class="author-av">JO</div><div class="author-info"><strong>Joana</strong><span>Doctoralia · 7 de octubre de 2026</span></div></div></article></div>
+<div class="review-slide" data-platform="doctoralia"><article class="test-card"><span class="google-badge"><span class="google-g">D</span> Doctoralia</span><span class="quote-mark">&quot;</span><span class="stars" aria-label="5 estrellas">★★★★★</span><blockquote class="review-text">Muy buen trato y profesionalidad.</blockquote><button class="review-more" type="button" aria-expanded="false">Leer reseña completa</button><div class="test-author"><div class="author-av">LP</div><div class="author-info"><strong>L. P.</strong><span>Doctoralia · 6 de octubre de 2026</span></div></div></article></div>
+<div class="review-slide" data-platform="doctoralia"><article class="test-card"><span class="google-badge"><span class="google-g">D</span> Doctoralia</span><span class="quote-mark">&quot;</span><span class="stars" aria-label="5 estrellas">★★★★★</span><blockquote class="review-text">Muy buena atención y trato cercano. Recomendable.</blockquote><button class="review-more" type="button" aria-expanded="false">Leer reseña completa</button><div class="test-author"><div class="author-av">SE</div><div class="author-info"><strong>Sergi</strong><span>Doctoralia · 3 de octubre de 2026</span></div></div></article></div>
+<div class="review-slide" data-platform="doctoralia"><article class="test-card"><span class="google-badge"><span class="google-g">D</span> Doctoralia</span><span class="quote-mark">&quot;</span><span class="stars" aria-label="5 estrellas">★★★★★</span><blockquote class="review-text">Soy un turista de Francia y tuve una emergencia dental durante mis vacaciones en Cambrils. Carol y su equipo me atendieron rápidamente y con gran profesionalidad. Me explicaron todo con claridad y me sentí muy bien atendido. La clínica es moderna y el trato excelente. Muy recomendable.</blockquote><button class="review-more" type="button" aria-expanded="false">Leer reseña completa</button><div class="test-author"><div class="author-av">LA</div><div class="author-info"><strong>Laurent</strong><span>Doctoralia · 2 de octubre de 2026</span></div></div></article></div>
+<div class="review-slide" data-platform="doctoralia"><article class="test-card"><span class="google-badge"><span class="google-g">D</span> Doctoralia</span><span class="quote-mark">&quot;</span><span class="stars" aria-label="5 estrellas">★★★★★</span><blockquote class="review-text">Muy buena experiencia. Carol es muy profesional y cercana, y todo el equipo te trata genial. La clínica es moderna y acogedora. Muy recomendable.</blockquote><button class="review-more" type="button" aria-expanded="false">Leer reseña completa</button><div class="test-author"><div class="author-av">PE</div><div class="author-info"><strong>P. E.</strong><span>Doctoralia · 1 de octubre de 2026</span></div></div></article></div>
+<div class="review-slide" data-platform="doctoralia"><article class="test-card"><span class="google-badge"><span class="google-g">D</span> Doctoralia</span><span class="quote-mark">&quot;</span><span class="stars" aria-label="5 estrellas">★★★★★</span><blockquote class="review-text">Excelente atención y trato. Muy recomendable.</blockquote><button class="review-more" type="button" aria-expanded="false">Leer reseña completa</button><div class="test-author"><div class="author-av">RU</div><div class="author-info"><strong>Rubén</strong><span>Doctoralia · 30 de septiembre de 2026</span></div></div></article></div>
+<div class="review-slide" data-platform="doctoralia"><article class="test-card"><span class="google-badge"><span class="google-g">D</span> Doctoralia</span><span class="quote-mark">&quot;</span><span class="stars" aria-label="5 estrellas">★★★★★</span><blockquote class="review-text">Muy contenta con el trato recibido. Carol es muy profesional y cercana, te explica todo con detalle y transmite mucha confianza. La clínica es moderna y el equipo muy amable. Muy recomendable.</blockquote><button class="review-more" type="button" aria-expanded="false">Leer reseña completa</button><div class="test-author"><div class="author-av">TA</div><div class="author-info"><strong>Taquel</strong><span>Doctoralia · 27 de julio de 2026</span></div></div></article></div>
+<div class="review-slide" data-platform="doctoralia"><article class="test-card"><span class="google-badge"><span class="google-g">D</span> Doctoralia</span><span class="quote-mark">&quot;</span><span class="stars" aria-label="5 estrellas">★★★★★</span><blockquote class="review-text">Trato excelente y muy profesional.</blockquote><button class="review-more" type="button" aria-expanded="false">Leer reseña completa</button><div class="test-author"><div class="author-av">AF</div><div class="author-info"><strong>Africa</strong><span>Doctoralia · 24 de julio de 2026</span></div></div></article></div>
+<div class="review-slide" data-platform="doctoralia"><article class="test-card"><span class="google-badge"><span class="google-g">D</span> Doctoralia</span><span class="quote-mark">&quot;</span><span class="stars" aria-label="5 estrellas">★★★★★</span><blockquote class="review-text">Muy buena atención y trato cercano.</blockquote><button class="review-more" type="button" aria-expanded="false">Leer reseña completa</button><div class="test-author"><div class="author-av">MA</div><div class="author-info"><strong>Mari</strong><span>Doctoralia · 23 de julio de 2026</span></div></div></article></div>
+<div class="review-slide" data-platform="doctoralia"><article class="test-card"><span class="google-badge"><span class="google-g">D</span> Doctoralia</span><span class="quote-mark">&quot;</span><span class="stars" aria-label="5 estrellas">★★★★★</span><blockquote class="review-text">Excelente atención, muy recomendable.</blockquote><button class="review-more" type="button" aria-expanded="false">Leer reseña completa</button><div class="test-author"><div class="author-av">AN</div><div class="author-info"><strong>A. N. M.</strong><span>Doctoralia · 22 de julio de 2026</span></div></div></article></div>
+<div class="review-slide" data-platform="doctoralia"><article class="test-card"><span class="google-badge"><span class="google-g">D</span> Doctoralia</span><span class="quote-mark">&quot;</span><span class="stars" aria-label="5 estrellas">★★★★★</span><blockquote class="review-text">Muy buen trato y profesionalidad.</blockquote><button class="review-more" type="button" aria-expanded="false">Leer reseña completa</button><div class="test-author"><div class="author-av">OT</div><div class="author-info"><strong>Oti</strong><span>Doctoralia · 21 de julio de 2026</span></div></div></article></div>
+<div class="review-slide" data-platform="doctoralia"><article class="test-card"><span class="google-badge"><span class="google-g">D</span> Doctoralia</span><span class="quote-mark">&quot;</span><span class="stars" aria-label="5 estrellas">★★★★★</span><blockquote class="review-text">Atención excelente y trato muy cercano.</blockquote><button class="review-more" type="button" aria-expanded="false">Leer reseña completa</button><div class="test-author"><div class="author-av">MA</div><div class="author-info"><strong>M. A. T.</strong><span>Doctoralia · 20 de julio de 2026</span></div></div></article></div>
+</div></div>
+<button class="carousel-arrow carousel-next" type="button" aria-label="Reseñas siguientes">›</button>
       <div class="carousel-dots" aria-label="Páginas de reseñas"></div>
     </div>
     <div class="reviews-footer reveal">
-      <a href="https://maps.app.goo.gl/2rxocN5NFAgVJwDB9" class="btn-google" target="_blank" rel="noopener">Ver todas las reseñas en Google</a>
+      <a href="https://maps.app.goo.gl/2rxocN5NFAgVJwDB9" class="btn-google" target="_blank" rel="noopener">Ver en Google</a>
+      <a href="https://www.doctoralia.es/perfil/carolina-gacen-serra" class="btn-google" target="_blank" rel="noopener">Ver en Doctoralia</a>
     </div>
   </div>
 </section>
@@ -943,7 +916,7 @@ footer{
             </div>
             <div class="citem-body">
               <strong>Teléfono</strong>
-              <span>610 830 742</span>
+              <a href="tel:+34610830742" style="color:var(--gold);text-decoration:none;">610 830 742</a>
             </div>
           </div>
 
@@ -953,7 +926,7 @@ footer{
             </div>
             <div class="citem-body">
               <strong>Email</strong>
-              <span>gacenserra@gmail.com</span>
+              <a href="mailto:gacenserra@gmail.com" style="color:var(--gold);text-decoration:none;">gacenserra@gmail.com</a>
             </div>
           </div>
 
@@ -976,28 +949,28 @@ footer{
         <form id="contactForm" onsubmit="handleSubmit(event, this)">
         <div class="frow">
           <div class="fgroup">
-            <label>Nombre</label>
-            <input type="text" name="nombre" placeholder="Tu nombre" required>
+            <label for="f-nombre">Nombre</label>
+            <input type="text" id="f-nombre" name="nombre" autocomplete="given-name" placeholder="Tu nombre" required>
           </div>
           <div class="fgroup">
-            <label>Apellidos</label>
-            <input type="text" name="apellidos" placeholder="Tus apellidos" required>
+            <label for="f-apellidos">Apellidos</label>
+            <input type="text" id="f-apellidos" name="apellidos" autocomplete="family-name" placeholder="Tus apellidos" required>
           </div>
         </div>
         <div class="frow">
           <div class="fgroup">
-            <label>Teléfono</label>
-            <input type="tel" name="telefono" placeholder="600 000 000" required>
+            <label for="f-telefono">Teléfono</label>
+            <input type="tel" inputmode="tel" id="f-telefono" name="telefono" autocomplete="tel" placeholder="600 000 000" required>
           </div>
           <div class="fgroup">
-            <label>Email</label>
-            <input type="email" name="email" placeholder="tu@email.com" required>
+            <label for="f-email">Email</label>
+            <input type="email" id="f-email" name="email" autocomplete="email" placeholder="tu@email.com" required>
           </div>
         </div>
         <div class="frow">
           <div class="fgroup full">
-            <label>Servicio de interés</label>
-            <select name="servicio">
+            <label for="f-servicio">Servicio de interés</label>
+            <select id="f-servicio" name="servicio">
               <option value="">Selecciona un servicio</option>
               <option>Odontología General</option>
               <option>Ortodoncia</option>
@@ -1010,11 +983,12 @@ footer{
         </div>
         <div class="frow">
           <div class="fgroup full">
-            <label>Mensaje (opcional)</label>
-            <textarea name="mensaje" placeholder="Cuéntanos en qué podemos ayudarte..."></textarea>
+            <label for="f-mensaje">Mensaje (opcional)</label>
+            <textarea id="f-mensaje" name="mensaje" placeholder="Cuéntanos en qué podemos ayudarte..."></textarea>
           </div>
         </div>
         <button class="btn-submit" type="submit"><span>Solicitar Cita</span></button>
+        <p style="font-size:11px;color:var(--muted);margin-top:12px;line-height:1.6">Usaremos tus datos solo para gestionar tu solicitud de cita. No compartiremos tu información con terceros con fines comerciales.</p>
         <div id="formError" class="form-error" role="alert" aria-live="assertive"></div>
         </form>
         <div id="formSuccess" class="form-status" role="status" aria-live="polite">
@@ -1032,6 +1006,11 @@ footer{
   </div>
 </section>
 
+<div class="mobile-cta" aria-label="Contacto rápido">
+  <a class="call" href="tel:+34610830742">Llamar</a>
+  <a class="wa" href="https://wa.me/34610830742" target="_blank" rel="noopener">WhatsApp</a>
+</div>
+
 <!-- FOOTER -->
 <footer>
   <div class="footer-inner">
@@ -1042,7 +1021,7 @@ footer{
       <a href="#testimonios">Testimonios</a>
       <a href="#contacto">Contacto</a>
     </div>
-    <div class="footer-copy">© 2025 Gacén &amp; Serra Dental · Rambla Jaume I, N9, Cambrils, Tarragona</div>
+    <div class="footer-copy">© 2026 Gacén &amp; Serra Dental · Rambla Jaume I, N9, Cambrils, Tarragona</div>
   </div>
 </footer>
 
@@ -1091,7 +1070,7 @@ document.querySelector('.hamburger').addEventListener('click', function() {
   const carousel=document.getElementById('reviewsCarousel');
   if(!carousel) return;
   const track=carousel.querySelector('.reviews-track');
-  const slides=[...carousel.querySelectorAll('.review-slide')];
+  let slides=[...carousel.querySelectorAll('.review-slide')];
   const prev=carousel.querySelector('.carousel-prev');
   const next=carousel.querySelector('.carousel-next');
   const dotsWrap=carousel.querySelector('.carousel-dots');
@@ -1124,6 +1103,13 @@ document.querySelector('.hamburger').addEventListener('click', function() {
   carousel.addEventListener('focusin',()=>clearInterval(timer));
   carousel.addEventListener('focusout',restart);
   window.addEventListener('resize',()=>{buildDots();page=0;render();restart()});
+  document.querySelectorAll('.reviews-filter').forEach(btn=>btn.addEventListener('click',()=>{
+    document.querySelectorAll('.reviews-filter').forEach(b=>b.classList.toggle('active',b===btn));
+    const f=btn.dataset.filter;
+    carousel.querySelectorAll('.review-slide').forEach(sl=>sl.style.display=(f==='all'||sl.dataset.platform===f)?'':'none');
+    slides=[...carousel.querySelectorAll('.review-slide')].filter(sl=>sl.style.display!=='none');
+    page=0;buildDots();render();restart();
+  }));
   buildDots();render();restart();
 
   carousel.querySelectorAll('.review-more').forEach(btn=>{
@@ -1138,6 +1124,16 @@ document.querySelector('.hamburger').addEventListener('click', function() {
 })();
 
 const RECAPTCHA_SITE_KEY = '6LfH_nMtAAAAAF62WJnFNwFIgJhDXkE-t-UTzCHp';
+let recaptchaLoading=false;
+function loadRecaptcha(){
+  if(recaptchaLoading || typeof grecaptcha!=='undefined') return;
+  recaptchaLoading=true;
+  const sc=document.createElement('script');
+  sc.src='https://www.google.com/recaptcha/api.js?render='+RECAPTCHA_SITE_KEY;
+  document.head.appendChild(sc);
+}
+document.getElementById('contactForm').addEventListener('focusin',loadRecaptcha,{once:true});
+if('IntersectionObserver' in window){new IntersectionObserver((e,o)=>{if(e[0].isIntersecting){loadRecaptcha();o.disconnect()}},{rootMargin:'400px'}).observe(document.getElementById('contacto'));}
 
 function handleSubmit(e, form) {
   e.preventDefault();
@@ -1152,6 +1148,7 @@ function handleSubmit(e, form) {
   btn.disabled = true;
   btnText.textContent = 'Enviando...';
 
+  loadRecaptcha();
   if (typeof grecaptcha === 'undefined') {
     btn.disabled = false;
     btnText.textContent = 'Solicitar Cita';
